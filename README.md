@@ -142,4 +142,4 @@ Notification is abstract; cannot be instantiated
 
 ## AI tool statement
 
-I used GitHub Copilot to assist with creating the Java source files, test programs, README documentation and build verification. I reviewed the generated code and am responsible for understanding and demonstrating it.
+I used ChatGPT as a learning and support tool during this assignment. It helped me understand Java object-oriented programming concepts, review my code, identify potential errors, explain compiler messages, and verify calculations and program outputs. I reviewed the feedback and made decisions about the implementation myself. I am responsible for understanding the submitted code and explaining it during the demonstration.
