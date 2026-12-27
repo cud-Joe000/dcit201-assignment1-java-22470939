@@ -2,7 +2,7 @@
 
 **Full name:** Cudjoe Elliot  
 **Student ID:** 22470939  
-**Public repository:** https://github.com/CudjoeElliot/dcit201-assignment1-java-22470939
+**Public repository:** https://github.com/cud-Joe000/dcit201-assignment1-java-22470939
 
 ## Run the programs
 
